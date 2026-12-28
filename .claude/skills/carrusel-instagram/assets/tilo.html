@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TILO — [Tema]</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,900&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --dorado: #C4973A; --dorado-claro: #D4AB5A; --crema: #F7F3EE; --calido: #EDE8E0;
+  --negro: #111111; --filete: #CCCCCC;
+  --alto: 1350;   /* 1350 (4:5), 1080 (1:1) o 1920 (historia) */
+  --escala: .4;
+}
+
+/* ── VISTA PREVIA: no tocar, el exportador la ignora ── */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #DDD; display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; padding: 32px; }
+.marco { width: calc(1080px * var(--escala)); height: calc(var(--alto) * 1px * var(--escala)); position: relative; }
+.slide {
+  width: 1080px; height: calc(var(--alto) * 1px);
+  transform: scale(var(--escala)); transform-origin: 0 0;
+  position: absolute; inset: 0 auto auto 0; overflow: hidden;
+  display: flex; flex-direction: column; padding: 76px 80px;
+  background: var(--crema); color: var(--negro); font-family: 'Inter', sans-serif;
+}
+
+/* ── MARCA ── */
+.calido { background: var(--calido); }
+.negro { background: var(--negro); color: #FFF; --filete: #3A3A3A; }
+.barra { display: flex; justify-content: space-between; align-items: center; font-size: 26px; position: relative; z-index: 2; }
+.barra.arriba { padding-bottom: 40px; border-bottom: 2px solid var(--filete); }
+.barra.abajo { padding-top: 40px; border-top: 2px solid var(--filete); }
+.logo { font-weight: 700; font-size: 32px; letter-spacing: 10px; }
+.negro .logo { color: var(--dorado); }
+.etiqueta { font-weight: 700; font-size: 24px; letter-spacing: 4px; text-transform: uppercase; }
+.centro { flex: 1; display: flex; flex-direction: column; justify-content: center; position: relative; z-index: 2; }
+h1, h2, .numero { font-family: 'Playfair Display', serif; font-weight: 900; }
+h1 { font-size: 150px; line-height: .95; letter-spacing: -3px; }
+h2 { font-size: 88px; line-height: 1.02; letter-spacing: -1px; text-wrap: balance; }
+em { font-style: italic; color: var(--dorado); }
+p { font-size: 38px; line-height: 1.45; margin-top: 36px; text-wrap: pretty; }
+.numero { font-size: 520px; line-height: 1; letter-spacing: -12px; color: var(--dorado); font-feature-settings: "lnum"; }
+.filete { width: 60px; height: 4px; background: var(--dorado); margin: 32px 0; }
+.trama {
+  position: absolute; color: var(--dorado); opacity: .15; border: 3px solid;
+  background: repeating-linear-gradient(45deg, transparent 0 14px, currentColor 14px 17px);
+}
+ul { list-style: none; margin-top: 48px; }
+li { font-size: 40px; line-height: 1.3; padding: 32px 0; border-top: 2px solid var(--filete); }
+</style>
+</head>
+<body>
+
+<!-- PORTADA -->
+<div class="marco"><section class="slide">
+  <div class="trama" aria-hidden="true" style="right:80px;top:250px;width:150px;height:230px"></div>
+  <div class="barra arriba"><span class="logo">TILO</span><span class="etiqueta">[Tema]</span></div>
+  <div class="centro"><h1>[Promesa con una <em>palabra clave</em>]</h1></div>
+  <div class="barra abajo"><span>[Bajada corta] →</span><span>1 / 5</span></div>
+</section></div>
+
+<!-- NÚMERO PROTAGONISTA -->
+<div class="marco"><section class="slide">
+  <div class="trama" aria-hidden="true" style="right:80px;top:230px;width:360px;height:440px"></div>
+  <div class="barra arriba"><span class="etiqueta">[Etiqueta]</span><span class="logo">TILO</span></div>
+  <div class="centro">
+    <div class="numero">1</div>
+    <div class="filete"></div>
+    <h2>[Una idea]</h2>
+    <p>[Apoyo de hasta 25 palabras]</p>
+  </div>
+  <div class="barra abajo"><span>tilo.com.ar</span><span>2 / 5</span></div>
+</section></div>
+
+<!-- TÍTULO PROTAGONISTA -->
+<div class="marco"><section class="slide calido">
+  <div class="trama" aria-hidden="true" style="right:-3px;width:1086px;height:300px;bottom:-3px"></div>
+  <div class="barra arriba"><span class="etiqueta">[Etiqueta]</span><span class="logo">TILO</span></div>
+  <div class="centro" style="justify-content:flex-start;padding-top:90px">
+    <h1 style="font-size:132px">[Frase con <em>acento</em>]</h1>
+    <div class="filete" style="margin-top:56px"></div>
+    <p style="margin-top:0">[Apoyo de hasta 25 palabras]</p>
+  </div>
+  <div class="barra abajo" style="border:0"><span>tilo.com.ar</span><span>3 / 5</span></div>
+</section></div>
+
+<!-- LISTA -->
+<div class="marco"><section class="slide">
+  <div class="barra arriba"><span class="etiqueta">[Etiqueta]</span><span class="logo">TILO</span></div>
+  <div class="centro">
+    <h2>[Título de la lista]</h2>
+    <ul><li>[Ítem 1]</li><li>[Ítem 2]</li><li>[Ítem 3]</li></ul>
+  </div>
+  <div class="barra abajo"><span>tilo.com.ar</span><span>4 / 5</span></div>
+</section></div>
+
+<!-- CIERRE -->
+<div class="marco"><section class="slide negro">
+  <div class="trama" aria-hidden="true" style="right:80px;bottom:200px;width:150px;height:400px;opacity:.3"></div>
+  <div class="barra arriba"><span class="logo">TILO</span><span class="etiqueta">[Tema]</span></div>
+  <div class="centro"><h1>[Pregunta con <em>acento</em>]</h1><p>[Una sola acción]</p></div>
+  <div class="barra abajo"><span>tilo.com.ar</span><span>5 / 5</span></div>
+</section></div>
+
+</body>
+</html>

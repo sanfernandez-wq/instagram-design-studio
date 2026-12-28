@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[Marca] — [Tema]</title>
+<!-- Cargar acá las tipografías de la guía de marca -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* ── 1. MARCA: reemplazar con la guía ── */
+:root {
+  --fondo: #FFFFFF;
+  --fondo-alt: #1A1A1A;
+  --texto: #1A1A1A;
+  --texto-alt: #FFFFFF;
+  --suave: #666666;
+  --acento: #1A1A1A;
+  --titulos: 'Inter', sans-serif;
+  --cuerpo: 'Inter', sans-serif;
+  /* ── 2. FORMATO: 1350 (4:5), 1080 (1:1) o 1920 (historia) ── */
+  --alto: 1350;
+  --escala: .4;
+}
+
+/* ── 3. VISTA PREVIA: no tocar, el exportador la ignora ── */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #DDD; display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; padding: 32px; }
+.marco { width: calc(1080px * var(--escala)); height: calc(var(--alto) * 1px * var(--escala)); position: relative; }
+.slide {
+  width: 1080px; height: calc(var(--alto) * 1px);
+  transform: scale(var(--escala)); transform-origin: 0 0;
+  position: absolute; inset: 0 auto auto 0; overflow: hidden;
+  display: flex; flex-direction: column; padding: 80px;
+  background: var(--fondo); color: var(--texto); font-family: var(--cuerpo);
+}
+
+/* ── 4. ESTRUCTURA: punto de partida, rediseñar según la marca ── */
+.slide.alt { background: var(--fondo-alt); color: var(--texto-alt); }
+.barra { display: flex; justify-content: space-between; align-items: center; font-size: 26px; }
+.centro { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 36px; }
+h1, h2 { font-family: var(--titulos); text-wrap: balance; }
+h1 { font-size: 128px; line-height: 1; }
+h2 { font-size: 80px; line-height: 1.05; }
+.numero { font-family: var(--titulos); font-size: 380px; line-height: .9; color: var(--acento); }
+p { font-size: 38px; line-height: 1.4; text-wrap: pretty; }
+</style>
+</head>
+<body>
+
+<div class="marco"><section class="slide">
+  <div class="barra"><span>[Marca]</span><span>1 / 3</span></div>
+  <div class="centro"><h1>[Promesa de portada]</h1><p>[Bajada corta]</p></div>
+</section></div>
+
+<div class="marco"><section class="slide">
+  <div class="barra"><span>[Marca]</span><span>2 / 3</span></div>
+  <div class="centro"><div class="numero">1</div><h2>[Una idea]</h2><p>[Apoyo de hasta 25 palabras]</p></div>
+</section></div>
+
+<div class="marco"><section class="slide alt">
+  <div class="barra"><span>[Marca]</span><span>3 / 3</span></div>
+  <div class="centro"><h1>[Cierre]</h1><p>[Una sola acción]</p></div>
+</section></div>
+
+</body>
+</html>
