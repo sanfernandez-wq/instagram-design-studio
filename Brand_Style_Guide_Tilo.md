@@ -10,13 +10,14 @@
 
 | Nombre | Hex | Rol / Uso |
 |---|---|---|
-| Dorado | #C4973A | Acento: números y palabras grandes, filetes, tramas |
-| Dorado claro | #D4AB5A | Variante del acento sobre negro |
+| Dorado | #99833B | El del logo oficial. Acento: números y palabras grandes, filetes, tramas |
 | Crema | #F7F3EE | Fondo principal |
 | Crema cálido | #EDE8E0 | Fondo alternativo, bloques |
 | Negro | #111111 | Títulos, y fondo del slide de cierre |
 | Gris | #888880 | Texto secundario grande |
 | Gris claro | #CCCCCC | Filetes y divisores |
+
+El carrusel del Mundial 2026 usa un dorado anterior, #C4973A: no copiarlo en piezas nuevas.
 
 El dorado y los grises tienen poco contraste sobre crema. En textos de menos de 48 px usar negro; el dorado chico funciona sobre negro.
 
@@ -30,9 +31,8 @@ Usar siempre los archivos de `Projects/Tilo/logos/`. No escribirlo con una tipog
 |---|---|
 | Claro (crema, crema cálido, blanco) | `tilo-negro.svg` |
 | Oscuro (negro) | `tilo-blanco.svg` |
-| Claro u oscuro, si es el único dorado de la pieza | `tilo-oro.svg` |
+| Claro u oscuro, como variante para destacar la marca en tamaño grande | `tilo-oro.svg` |
 
-- El dorado del logo es #99833B, distinto del acento #C4973A. Juntos parecen un error, por eso no se combinan.
 - Las líneas internas son finas: no bajar de 64 px de alto en un lienzo de 1080.
 - Dejar aire alrededor y no ponerlo sobre tramas ni fotos cargadas.
 

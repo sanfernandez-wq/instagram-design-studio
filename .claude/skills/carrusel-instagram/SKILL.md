@@ -59,7 +59,7 @@ node .claude/skills/carrusel-instagram/scripts/exportar.mjs Projects/<Marca>/<te
 
 Genera `<tema-corto>/01.png`, `02.png`... y `vista-general.png`. Necesita Node y Playwright; si no están y no se pueden instalar, entregar el HTML y decir que falta exportar.
 
-El control marca **ERROR** (texto cortado o fuera del lienzo, imagen rota, tipografía sin cargar, numeración que no coincide) y **AVISO** (texto chico, poco contraste, cajas de texto superpuestas). Corregir todos los errores. Los avisos se corrigen, salvo decisión de diseño que se pueda explicar. En Tilo es esperable el de contraste en números y palabras gigantes en dorado sobre crema; en texto chico, no.
+El control marca **ERROR** (texto cortado o fuera del lienzo, imagen rota, tipografía sin cargar, numeración que no coincide) y **AVISO** (texto chico, poco contraste, cajas de texto superpuestas). Corregir todos los errores. Los avisos se corrigen, salvo decisión de diseño que se pueda explicar.
 
 Después **abrir y mirar** `vista-general.png` y cada PNG dudoso: el control no sabe si la pieza es linda ni si un título cortó mal. Revisar jerarquía, cortes de línea, palabras sueltas, equilibrio y la lista de "lo que no se debe hacer" de la guía. Corregir y volver a exportar.
 
