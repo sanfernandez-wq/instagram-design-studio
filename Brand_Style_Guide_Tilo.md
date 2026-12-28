@@ -2,7 +2,7 @@
 
 **Marca:** TILO Estudio · tilo.com.ar
 
-> Extraída de `Projects/Tilo/carousel-mundial-2026.html`, la única pieza de referencia en el repositorio. Falta que Tilo la valide y sume el logo oficial.
+> Extraída de `Projects/Tilo/carousel-mundial-2026.html`, y de los logos oficiales de `Projects/Tilo/logos/`. Falta que Tilo la valide.
 
 ---
 
@@ -10,7 +10,7 @@
 
 | Nombre | Hex | Rol / Uso |
 |---|---|---|
-| Dorado | #C4973A | Acento: números y palabras grandes, filetes, tramas, logo |
+| Dorado | #C4973A | Acento: números y palabras grandes, filetes, tramas |
 | Dorado claro | #D4AB5A | Variante del acento sobre negro |
 | Crema | #F7F3EE | Fondo principal |
 | Crema cálido | #EDE8E0 | Fondo alternativo, bloques |
@@ -19,6 +19,22 @@
 | Gris claro | #CCCCCC | Filetes y divisores |
 
 El dorado y los grises tienen poco contraste sobre crema. En textos de menos de 48 px usar negro; el dorado chico funciona sobre negro.
+
+---
+
+# Logo
+
+Usar siempre los archivos de `Projects/Tilo/logos/`. No escribirlo con una tipografía, redibujarlo, recolorearlo ni deformarlo.
+
+| Fondo | Archivo |
+|---|---|
+| Claro (crema, crema cálido, blanco) | `tilo-negro.svg` |
+| Oscuro (negro) | `tilo-blanco.svg` |
+| Claro u oscuro, si es el único dorado de la pieza | `tilo-oro.svg` |
+
+- El dorado del logo es #99833B, distinto del acento #C4973A. Juntos parecen un error, por eso no se combinan.
+- Las líneas internas son finas: no bajar de 64 px de alto en un lienzo de 1080.
+- Dejar aire alrededor y no ponerlo sobre tramas ni fotos cargadas.
 
 ---
 
@@ -32,13 +48,13 @@ Editorial, cálido y sobrio: una revista de diseño, no una placa promocional. M
 
 - **Títulos y números:** Playfair Display Black (900) o Bold, muy grande, interlineado apretado (0,88 a 1,05) y espaciado levemente negativo. La palabra clave va en itálica dorada.
 - **Cuerpo y etiquetas:** Inter Regular, con Bold para destacar datos.
-- **Etiquetas y logotipo:** Inter Bold en mayúsculas, con espaciado amplio (4 a 10 px).
+- **Etiquetas:** Inter Bold en mayúsculas, con espaciado amplio (4 px).
 
 ---
 
 # Recursos Gráficos
 
-- **Trama diagonal a 45°** de líneas doradas finas, tomada del logo. Va de fondo, muy tenue (7 a 15 % de opacidad), en bloques con borde fino.
+- **Trama diagonal** de líneas doradas finas que suben hacia la derecha, como en el logo. Va de fondo, muy tenue (7 a 15 % de opacidad), en bloques con borde fino.
 - **Número o palabra gigante** como protagonista de los slides de dato.
 - **Filete dorado corto** (60 × 4 px) antes del título.
 - **Encabezado y pie** separados por un filete gris: etiqueta y logo arriba, web y numeración abajo.

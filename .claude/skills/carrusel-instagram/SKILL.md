@@ -46,7 +46,7 @@ Crear la pieza en `Projects/<Marca>/<tema-corto>.html`:
 - Un elemento dominante por slide (número, palabra o imagen). Si todo pesa igual, nada se lee.
 - Alternar al menos dos composiciones y un fondo distinto, para que no sea la misma placa repetida.
 - Marcar los adornos con `aria-hidden="true"`: el control los ignora.
-- Logo: usar el archivo oficial. Si no está en el repositorio, poner el nombre en texto y avisar que falta. No redibujarlo.
+- Logo: usar el archivo oficial. Los de Tilo están en `Projects/Tilo/logos/`: negro sobre fondo claro, blanco sobre oscuro (la guía explica cuándo va el dorado). Si el de otra marca no está en el repositorio, poner el nombre en texto y avisar que falta. No redibujarlo.
 - Fotos: solo las provistas o con licencia. Si falta una, resolver con tipografía y formas.
 
 Cada slide es un elemento `.slide` con ancho y alto fijos en píxeles; el exportador los busca así.
