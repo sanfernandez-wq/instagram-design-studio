@@ -47,8 +47,9 @@ Editorial, cálido y sobrio: una revista de diseño, no una placa promocional. M
 # Dirección Tipográfica
 
 - **Títulos y números:** Playfair Display Black (900) o Bold, muy grande, interlineado apretado (0,88 a 1,05) y espaciado levemente negativo. La palabra clave va en itálica dorada.
-- **Cuerpo y etiquetas:** Inter Regular, con Bold para destacar datos.
-- **Etiquetas:** Inter Bold en mayúsculas, con espaciado amplio (4 px).
+- **Bajadas y frases cortas:** Cormorant Garamond SemiBold Italic, de 50 px o más: es fina y en tamaño chico se pierde.
+- **Cuerpo y etiquetas:** Heebo Regular, con Bold para destacar datos.
+- **Etiquetas:** Heebo Bold en mayúsculas, con espaciado amplio (4 px).
 
 ---
 
@@ -72,5 +73,5 @@ Español rioplatense con voseo, cercana y directa ("Contanos en los comentarios"
 
 - No sumar colores fuera de la paleta.
 - No usar la trama con fuerza ni detrás de texto de lectura.
-- No usar serif en cuerpo de texto ni una tercera tipografía.
+- No usar serif en cuerpo de texto ni tipografías fuera de estas tres.
 - No llenar el slide: si no entra, se divide en dos.

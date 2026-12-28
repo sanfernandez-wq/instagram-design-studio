@@ -1,6 +1,6 @@
 ---
 name: carrusel-instagram
-description: Diseña carruseles, posts e historias de Instagram para Tilo Estudio en HTML, con su identidad (dorado, crema, Playfair Display + Inter), y los exporta a PNG listos para publicar, con caption y textos alternativos. También sirve para otras marcas del repositorio, como Grupo MG, si se las nombra. Usar siempre que se pida un carrusel, post, placa, slide, historia o pieza para Instagram, aunque no se nombre la skill, o cuando se quiera exportar o corregir un carrusel HTML existente. No usar para la estrategia o el calendario mensual, ni cuando se pida la pieza en Canva, Figma o Adobe Express.
+description: Diseña carruseles, posts e historias de Instagram para Tilo Estudio en HTML, con su identidad (dorado, crema, Playfair Display, Cormorant Garamond y Heebo), y los exporta a PNG listos para publicar, con caption y textos alternativos. También sirve para otras marcas del repositorio, como Grupo MG, si se las nombra. Usar siempre que se pida un carrusel, post, placa, slide, historia o pieza para Instagram, aunque no se nombre la skill, o cuando se quiera exportar o corregir un carrusel HTML existente. No usar para la estrategia o el calendario mensual, ni cuando se pida la pieza en Canva, Figma o Adobe Express.
 ---
 
 # Carrusel de Instagram
